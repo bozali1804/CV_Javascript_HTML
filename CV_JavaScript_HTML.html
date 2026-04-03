@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Alihan Boz — CV</title>
+    <style>
+        :root{
+            --bg:#f4f6f8;
+            --card:#ffffff;
+            --muted:#6b7280;
+            --accent:#1f6feb;
+            --border:#e6e9ee;
+            --radius:12px;
+            --max-width:900px;
+        }
+
+        html,body{
+            height:100%;
+            margin:0;
+            padding:0;
+            font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;
+            background:var(--bg);
+            color:#111;
+        }
+
+        .container{
+            max-width:var(--max-width);
+            margin:36px auto;
+            background:var(--card);
+            border-radius:var(--radius);
+            padding:36px;
+            box-shadow:0 6px 30px rgba(18,38,63,0.08);
+            border:1px solid var(--border);
+        }
+
+        header{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .intro-left{flex:1 1 60%}
+
+        h1{
+            margin:0;
+            font-size:26px;
+            letter-spacing:0.2px;
+        }
+
+        .role{
+            margin-top:6px;
+            color:var(--muted);
+            font-weight:600;
+        }
+
+        .contact{
+            font-size:14px;
+            color:var(--muted);
+            margin-top:10px;
+            line-height:1.5;
+        }
+
+        .contact a{
+            color:var(--accent);
+            text-decoration:none;
+            word-break:break-all;
+        }
+
+        .section{margin-top:28px}
+
+        .section h2{
+            margin:0 0 12px 0;
+            font-size:16px;
+            color:#0f1724;
+            border-left:4px solid var(--border);
+            padding-left:12px;
+            font-weight:700;
+        }
+
+        .profile p{
+            margin:0 0 8px 0;
+            color:var(--muted);
+            max-width:100%;
+            overflow-wrap:break-word;
+        }
+
+        .skills-grid{
+            display:grid;
+            grid-template-columns:repeat(6,1fr);
+            gap:10px;
+        }
+        .skill{
+            background:#fbfdff;
+            border:1px solid var(--border);
+            padding:8px 10px;
+            border-radius:8px;
+            text-align:center;
+            font-weight:600;
+            font-size:13px;
+            box-shadow:0 1px 2px rgba(16,24,40,0.03);
+            transition:transform .16s ease,box-shadow .16s ease;
+            color:#0f1724;
+        }
+        .skill:hover{
+            transform:translateY(-4px);
+            box-shadow:0 6px 20px rgba(16,24,40,0.08);
+        }
+
+        .job{margin-bottom:14px;}
+        .job h3{margin:0;font-size:15px;}
+        .muted-meta{font-size:13px;color:var(--muted);margin-bottom:8px;}
+        .bullets{margin:8px 0 0 18px;color:var(--muted);}
+        .bullets li{margin-bottom:6px;}
+
+        ul.simple{
+            margin:8px 0 0 18px;
+            color:var(--muted);
+        }
+
+        .two-col{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:20px;
+        }
+
+        @media (max-width:800px){
+            .skills-grid{grid-template-columns:repeat(3,1fr);}
+            .two-col{grid-template-columns:1fr;}
+            .profile p{max-width:100%;}
+        }
+
+        /* FINAL — PDF OPTIMIZED */
+        @media print {
+
+            @page {
+                size: A4;
+                margin: 10mm;
+            }
+
+            html, body {
+                background: white !important;
+            }
+
+            body {
+                margin: 0;
+                padding: 0;
+                transform: scale(0.94);           /* SAYFAYA TAM SIĞDIRIR */
+                transform-origin: top left;       /* Sola yaslanır */
+                width: 100%;
+            }
+
+            .container {
+                box-shadow: none !important;
+                border: none !important;
+                margin: 0 !important;
+                border-radius: 0 !important;
+                width: 100% !important;
+                max-width: 100% !important;       /* YATAY TAŞMA YOK */
+                padding: 28px 32px !important;
+                overflow: hidden !important;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(6, 1fr);
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .skill:hover {
+                transform:none !important;
+                box-shadow:none !important;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="intro-left">
+                <h1>Alihan Boz</h1>
+                <div class="role">Frontend-Focused Full Stack Developer — JavaScript · Vue.js · Vuex · React</div>
+                <div class="contact">
+                    <div><strong>Location:</strong> Aksaray, Türkiye</div>
+                    <div><strong>Phone:</strong> 0507 822 42 11</div>
+                    <div><strong>Email:</strong> <a href="mailto:boz.ali1997@gmail.com">boz.ali1997@gmail.com</a></div>
+                    <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/alihanboz-119410229/">https://www.linkedin.com/in/alihanboz-119410229/</a></div>
+                    <div><strong>GitHub:</strong> <a href="https://github.com/bozali1804">github.com/bozali1804</a></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="section profile">
+            <h2>Profile Summary</h2>
+            <p>
+                Frontend-focused Full Stack Developer experienced in modern JavaScript ecosystems and 
+                UI architecture. Specialist in Vue.js and Vuex with practical experience in React and Angular. 
+                Skilled at building modular, reusable component libraries, integrating RESTful APIs, and 
+                delivering maintainable UI solutions in agile teams.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid" role="list">
+                <div class="skill">JavaScript</div>
+                <div class="skill">Vue.js</div>
+                <div class="skill">Vuex</div>
+                <div class="skill">React</div>
+                <div class="skill">Angular</div>
+                <div class="skill">HTML</div>
+
+                <div class="skill">CSS</div>
+                <div class="skill">Java</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Python</div>
+                <div class="skill">C++</div>
+                <div class="skill">MySQL</div>
+
+                <div class="skill">SQL</div>
+                <div class="skill">Docker</div>
+                <div class="skill">Linux</div>
+                <div class="skill">Postman</div>
+                <div class="skill">Matlab</div>
+                <div class="skill">AutoCAD</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Professional Experience</h2>
+
+            <div class="job">
+                <h3>Softtech Intelligence — Full Stack Developer (Remote)</h3>
+                <div class="muted-meta">Apr 2023 – Present | Istanbul, Türkiye (Remote)</div>
+                <ul class="bullets">
+                    <li>Developed modular, scalable UI components with Vue.js, Vuex and JavaScript.</li>
+                    <li>Integrated RESTful APIs, improved state management and optimized data-driven views.</li>
+                    <li>Implemented reusable frontend modules enhancing code consistency and maintainability.</li>
+                    <li>Actively participated in agile planning, code reviews and architectural discussions.</li>
+                    <li>Improved reliability and testability of UI systems through clean code standards.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Egerobot — Software Developer Intern</h3>
+                <div class="muted-meta">Oct 2022 – Feb 2023</div>
+                <ul class="bullets">
+                    <li>Built Python-based automation scripts to streamline ML data workflows.</li>
+                    <li>Prepared datasets and assisted with model evaluation and improvement cycles.</li>
+                    <li></li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Wolferstech — Full-Stack Developer Intern</h3>
+                <div class="muted-meta">Oct 2022 – Feb 2023</div>
+                <ul class="bullets">
+                    <li>Created responsive web pages using HTML/CSS and contributed to Java backend tasks.</li>
+                    <li>Improved performance and fixed bugs alongside senior developers.</li>
+                    <li></li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Orion Innovation Turkey — Software Product Specialist</h3>
+                <div class="muted-meta">Jan 2022 – Oct 2022</div>
+                <ul class="bullets">
+                    <li>Developed Python & Linux automation tools for telecom product monitoring.</li>
+                    <li>Provided international support and took part in reliability enhancement processes.</li>
+                    <li></li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Aras Construction — Part-Time Electrical Engineer</h3>
+                <div class="muted-meta">May 2019 – Jun 2020</div>
+                <ul class="bullets">
+                    <li>Supported hospital modernization efforts using Matlab for modelling and analysis.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section two-col">
+            <div>
+                <h2>Projects</h2>
+                <ul class="simple">
+                    <li>AI-Based Work Safety Program — Python, Data Labelling</li>
+                    <li>Web Scraping Project — Python</li>
+                    <li>Infrastructure Revision — Matlab, Linux</li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Education</h2>
+                <ul class="simple">
+                    <li><strong>Yıldız Technical University</strong> — B.Sc. Electrical Engineering (2016–2023)</li>
+                    <li><strong>Aksaray Abdulhamid Han Science High School</strong> (2011–2015)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Additional</h2>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+                <div>
+                    <h3 style="margin:0 0 8px 0;font-size:14px">Languages</h3>
+                    <p style="margin:0;color:var(--muted)">Turkish — Native<br/>English — C2<br/>German — A2</p>
+                </div>
+                <div>
+                    <h3 style="margin:0 0 8px 0;font-size:14px">Clubs & Courses</h3>
+                    <p style="margin:0;color:var(--muted)">
+                        IEEE YTU — Member (18 months)<br/>
+                        YTU CASS — Arduino trainer (9 months)<br/>
+                        Brainnest — Cisco Network Engineering Certificate
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
